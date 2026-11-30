@@ -1,8 +1,8 @@
 # Changelog
 
-Clean Slate updates by hand: you download a zip, replace the folder, and press reload. So every entry here leads with whether that is worth doing, and **Update if** says who should bother.
+If you installed Clean Slate from the Chrome Web Store or Edge Add-ons, updates arrive on their own and you can skip this page.
 
-Watch this repository (Watch → Custom → Releases) to hear about a new one.
+A copy installed from a zip updates by hand: you download a new zip, replace the folder, and press reload. So every entry here leads with whether that is worth doing, and **Update if** says who should bother. Watch this repository (Watch → Custom → Releases) to hear about a new one.
 
 ## 1.0.0 — 2026-11-16
 
