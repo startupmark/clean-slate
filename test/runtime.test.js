@@ -380,6 +380,8 @@ const viewOf = (p) => runtime.feedView(p, shippedDetection.feedPaths, shippedDet
 test("every page is home, a known feed view, unknown, or off the feed", () => {
   assert.equal(viewOf("/feed/"), "home");
   assert.equal(viewOf("/feed/foryou/"), "home");
+  assert.equal(viewOf("/feed/network/"), "home", "the Network tab beside For you");
+  assert.equal(viewOf("/feed/network/extra/"), "unknown");
   // Left alone on purpose, every one of them showing posts the selector matches.
   for (const p of ["/feed/following/", "/feed/hashtag/leadership/", "/feed/news/",
     "/feed/update/urn:li:activity:7498081285039501312/"]) {

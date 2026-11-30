@@ -4,7 +4,7 @@
 account, no analytics and no network request of any kind. Everything below
 happens inside your browser profile.
 
-Last updated: 2026-11-14.
+Last updated: 2026-11-30.
 
 ## What is stored, and where
 
@@ -26,7 +26,8 @@ never leaves your machine, and deleting it is one click.
 ## What is never stored
 
 The text of posts that were not hidden. Your LinkedIn credentials or session.
-Anything from a page other than the LinkedIn home feed. Any identifier for you.
+Anything from a page other than the LinkedIn home feed (the For you and Network
+tabs). Any identifier for you.
 
 One thing worth being exact about: judging a post you kept, by starring it or
 choosing "More like this", adds that post's words to the learned model. That is a
