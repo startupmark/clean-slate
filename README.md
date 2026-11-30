@@ -47,7 +47,15 @@ Switch from the toolbar button. The choice applies until you change it.
 
 ## Install
 
-There is no store listing yet, so Clean Slate is installed by hand. It takes about a minute and you do not need Git or any developer tools.
+Get Clean Slate from the [Chrome Web Store](https://chromewebstore.google.com/detail/clean-slate/kkompfhombhefecgoooflmdcbijdknho) or [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/clean-slate/cbmfifdjookppieipdofbpodomogoffn), then open your LinkedIn home feed. A welcome card explains what it changed, and the Clean Slate button in your browser toolbar opens the settings.
+
+A store copy updates itself. When a change to LinkedIn's markup breaks detection and a fix ships, your browser picks it up without you doing anything. Each update goes through the store's review first, so a fix can take a few days to reach you.
+
+Already running a copy you installed from a zip? Export your settings from Preferences, remove the old copy, install from the store, and import them. The two copies don't share settings, so skip the export and you start from scratch.
+
+### Install from a zip
+
+If you'd rather not use a store, you can install it by hand. It takes about a minute and you do not need Git or any developer tools.
 
 **1. Download it.** Get the zip from the [latest release](https://github.com/startupmark/clean-slate/releases/latest). It is named for the version, such as `clean-slate-0.1.0.zip`.
 
@@ -63,7 +71,7 @@ There is no store listing yet, so Clean Slate is installed by hand. It takes abo
 
 To update later, download the new zip, replace the folder's contents, and click the reload arrow on the Clean Slate card at `chrome://extensions`. To uninstall, click **Remove** on that card. Everything Clean Slate stored is deleted with it.
 
-**Clean Slate cannot update itself, and it cannot tell you when it needs to.** An extension loaded from a folder never auto-updates, and this one makes no network requests, so it has no way to reach you. LinkedIn changes its markup often, and when it does, detection breaks until you install a new zip. To hear about one, press **Watch** at the top of this page, choose **Custom**, and tick **Releases**. GitHub will email you. [CHANGELOG.md](CHANGELOG.md) says whether a given release is worth the five steps.
+**Installed this way, Clean Slate cannot update itself, and it cannot tell you when it needs to.** An extension loaded from a folder never auto-updates, and this one makes no network requests, so it has no way to reach you. LinkedIn changes its markup often, and when it does, detection breaks until you install a new zip. To hear about one, press **Watch** at the top of this page, choose **Custom**, and tick **Releases**. GitHub will email you. [CHANGELOG.md](CHANGELOG.md) says whether a given release is worth the five steps.
 
 If you use Git, cloning the repository and pointing **Load unpacked** at the `extension/` folder does the same thing and makes updates a `git pull`.
 
