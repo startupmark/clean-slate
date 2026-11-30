@@ -13,7 +13,7 @@ var CleanSlateEngine = (() => {
       post: "main div[componentkey*='FeedType']:has(> div[role='listitem'])",
       feedColumn: "main div[role='list']"
     },
-    feedPaths: ["/feed", "/feed/foryou"],
+    feedPaths: ["/feed", "/feed/foryou", "/feed/network"],
     otherFeedPaths: ["/feed/following", "/feed/hashtag", "/feed/update", "/feed/news"],
     locales: {
       en: {

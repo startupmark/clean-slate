@@ -4,6 +4,24 @@ If you installed Clean Slate from the Chrome Web Store or Edge Add-ons, updates 
 
 A copy installed from a zip updates by hand: you download a new zip, replace the folder, and press reload. So every entry here leads with whether that is worth doing, and **Update if** says who should bother. Watch this repository (Watch → Custom → Releases) to hear about a new one.
 
+## 1.0.1 — 2026-11-30
+
+**Update if** you use the Network tab on your feed. On 1.0.0 it isn't filtered, and you get the breakage banner instead. The rest of this release is new features, so update when it suits you.
+
+### Added
+
+- **The Network tab is filtered.** Your feed now has two tabs, For you and Network. Clean Slate only knew about For you and raised the breakage banner on Network. Both tabs now use the same rules.
+- **A status mark** in the bottom-left corner names the mode and profile you're in, such as "Focus · Hiring profile".
+- **A notice when everything is hidden.** Once five or more posts have been judged and all of them are hidden, the top of the feed says so and offers Switch to Discover, Edit topics or Show them. In Digest, the digest card carries the same message.
+- **Keyboard shortcuts.** Alt+Shift+H hides the post at the top of the screen, Alt+Shift+S shows it, and Alt+Shift+R opens the review page. You can change them on your browser's shortcuts page.
+- **A three-step welcome card:** what Clean Slate does, picking a mode, and how feedback, profiles and shortcuts work.
+
+### Fixed
+
+- **The popup's notice for non-English feeds fits on two lines,** even for the longest language names.
+
+The privacy policy now counts the Network tab as part of the home feed, since posts hidden there go into the same log.
+
 ## 1.0.0 — 2026-11-16
 
 **Update if** you'd rather install from the Chrome Web Store or Edge Add-ons. If you're on 0.1.2, you don't need this release: it changes nothing in how Clean Slate works.

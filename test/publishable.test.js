@@ -98,13 +98,14 @@ test("the feed gate matches the home feed exactly, not everything beneath it", (
   const paths = JSON.parse(fs.readFileSync(path.join(EXTENSION_DIR, "detection.json"), "utf8")).feedPaths;
   const admits = (pathname) => runtime.matchesFeedPath(pathname, paths);
 
-  for (const home of ["/feed", "/feed/", "/feed/foryou", "/feed/foryou/"]) {
+  for (const home of ["/feed", "/feed/", "/feed/foryou", "/feed/foryou/", "/feed/network", "/feed/network/"]) {
     assert.ok(admits(home), `the home feed itself is no longer matched: ${home}`);
   }
   for (const elsewhere of [
     "/feed/hashtag/leadership/",
     "/feed/following/",
     "/feed/foryou/extra/",
+    "/feed/network/extra/",
     "/feed/news/",
     "/feed/update/urn:li:activity:7498081285039501312/",
     "/messaging/thread/123/",
